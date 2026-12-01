@@ -1,0 +1,24 @@
+{
+  "description": "本地私有配置模板，不填真实 AppID；该文件通常不被纳入版本管理",
+  "projectname": "%E6%98%9F%E7%8E%AF%E7%A9%BF%E5%88%BA",
+  "setting": {
+    "compileHotReLoad": true,
+    "urlCheck": false,
+    "coverView": false,
+    "lazyloadPlaceholderEnable": false,
+    "skylineRenderEnable": false,
+    "preloadBackgroundData": false,
+    "autoAudits": false,
+    "useApiHook": true,
+    "showShadowRootInWxmlPanel": false,
+    "useStaticServer": false,
+    "useLanDebug": false,
+    "showES6CompileOption": false,
+    "useGlassEaselForWxml": false,
+    "checkInvalidKey": true,
+    "ignoreDevUnusedFiles": true,
+    "bigPackageSizeSupport": false,
+    "es6": false
+  },
+  "libVersion": "3.17.6"
+}

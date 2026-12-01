@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 180" width="24" height="180" role="img" aria-label="energy needle"
+     style="color:#F2F5FF;--needle-glow:#54E6D2">
+  <path d="M12 14V172" fill="none" stroke="var(--needle-glow,#54E6D2)" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+  <circle cx="12" cy="14" r="7.4" fill="none" stroke="var(--needle-glow,#54E6D2)" stroke-width="2" opacity=".50"/>
+  <circle cx="12" cy="14" r="5.5" fill="currentColor"/>
+  <path d="M9.6 14H14.4V164L12 172L9.6 164Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "appid": "touristappid",
+  "projectname": "xinghuan-pierce-v0.1-study",
+  "compileType": "game",
+  "libVersion": "3.17.6",
+  "setting": {
+    "es6": false,
+    "urlCheck": false,
+    "autoAudits": false,
+    "checkInvalidKey": true,
+    "ignoreDevUnusedFiles": true,
+    "bigPackageSizeSupport": false,
+    "compileHotReLoad": true
+  },
+  "description": "《星环穿刺》v0.1 反编译工程，appid 置为游客模式，仅供本地阅读与调试"
+}

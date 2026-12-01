@@ -1,0 +1,11 @@
+# 依赖与产物
+node_modules/
+*.log
+
+# 原始加密包：只留在本地，不入库（它是原作者的原始分发包）
+_原始包/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

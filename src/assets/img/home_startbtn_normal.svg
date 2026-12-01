@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110" width="460" height="110" role="img" aria-label="start button normal">
+  <defs>
+    <linearGradient id="startGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#54E6D2"/>
+      <stop offset="100%" stop-color="#62A8FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="450" height="100" rx="50" fill="url(#startGrad)"
+        stroke="#54E6D2" stroke-opacity=".35" stroke-width="8"/>
+  <rect x="5" y="5" width="450" height="100" rx="50" fill="none"
+        stroke="#F2F5FF" stroke-opacity=".40" stroke-width="2"/>
+</svg>
